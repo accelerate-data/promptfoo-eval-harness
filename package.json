@@ -34,7 +34,7 @@
   "dependencies": {
     "@openai/codex": "0.166.0",
     "@openai/codex-sdk": "0.177.1",
-    "@opencode-ai/sdk": "1.19.5",
+    "@opencode-ai/sdk": "1.19.6",
     "js-yaml": "^5.5.0",
     "p-limit": "^3.1.0",
     "promptfoo": "0.128.0",
